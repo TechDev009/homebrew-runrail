@@ -2,9 +2,9 @@
 cask "runrail" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.3.0"
-  sha256 arm:   "d6db95e0893f7803ea5a8d158a7dc399e8fd792c3fc65f15f8cb6c28aa88d03e",
-         intel: "5a76f976405cbacb46562f41c646ede22ed256b43ee8dbd8a5b58e8d6a097328"
+  version "0.4.0"
+  sha256 arm:   "972f8e417b2bbc808431d225531275318072367631c2cbb5544ecc5576798c89",
+         intel: "5e72bf15a009384ab5d7a5a6c9e836bc2145992e14dde5d7827dc2594b4a029e"
 
   url "https://github.com/TechDev009/runrail-desktop/releases/download/v#{version}/Runrail_#{version}_#{arch}.dmg"
   name "Runrail"
