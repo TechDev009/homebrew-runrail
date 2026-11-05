@@ -6,23 +6,23 @@ class Runrail < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/TechDev009/runrail/releases/download/v0.3.0/runrail-0.3.0-darwin-arm64.tar.gz"
-      sha256 "4dde94422c19e6cea8904c4cc5e9adcbeca7616099aece5158ed76ec8739fea2"
+      url "https://github.com/TechDev009/runrail/releases/download/v0.4.0/runrail-0.4.0-darwin-arm64.tar.gz"
+      sha256 "a362be2f9b356f69ebb276747064251e3a74393bc6c065a302a933c3b811b762"
     end
     on_intel do
-      url "https://github.com/TechDev009/runrail/releases/download/v0.3.0/runrail-0.3.0-darwin-x64.tar.gz"
-      sha256 "61cf02899beb0efbf07f2893ba66b9cbcdbd0901c5c1291ac0b0fe44412adf10"
+      url "https://github.com/TechDev009/runrail/releases/download/v0.4.0/runrail-0.4.0-darwin-x64.tar.gz"
+      sha256 "c1dd15ccf6aa10f462339afd1dc14559fb43ad05b0963febeeb2b8e7ff1658b1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TechDev009/runrail/releases/download/v0.3.0/runrail-0.3.0-linux-arm64.tar.gz"
-      sha256 "a7bc962a37e2780f7b02ba1b23ca64d971d66827322e42676e477b538314e07a"
+      url "https://github.com/TechDev009/runrail/releases/download/v0.4.0/runrail-0.4.0-linux-arm64.tar.gz"
+      sha256 "a449dfbec38e12af4a90156a109093ce7a3f4d68e0ca48e5e4283683989d0bd7"
     end
     on_intel do
-      url "https://github.com/TechDev009/runrail/releases/download/v0.3.0/runrail-0.3.0-linux-x64.tar.gz"
-      sha256 "d956fe43e3d839b7c0df08683d363e01eec91fa40622198ef1e34c56605750f1"
+      url "https://github.com/TechDev009/runrail/releases/download/v0.4.0/runrail-0.4.0-linux-x64.tar.gz"
+      sha256 "119b89654dd50b1ca4d286c725d50ff60e9f59e0ab817288a0cad2122eb589fd"
     end
   end
 
